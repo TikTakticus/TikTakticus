@@ -1,16 +1,26 @@
-## Hi there 👋
+## TikTakticus — Lokal. Nüchtern. Ohne Telemetrie.
 
-<!--
-**TikTakticus/TikTakticus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *„Laplaces Dämon behauptet, das Universum sei vollständig deterministisch. Der Mann hat offensichtlich noch nie versucht, ein Windows-Netzwerkproblem nach einem Reboot zu reproduzieren.“*
 
-Here are some ideas to get you started:
+Ich baue **local-first Werkzeuge unter MIT-Lizenz** für Leute, die keine Lust auf 400-MB-Wrapper, Cloud-Zwang und geschwätzige Hintergrunddienste haben. Kurz gesagt: Software, die genau das tut, was draufsteht – und danach einfach den Mund hält.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Womit ich mir die Nerven ruiniere
+
+- **Netzwerk & Tunnel-Hygiene:** WireGuard-Setups, DNS-Filterung über Shannon-Entropie (damit DGA-Rauschen und Tracking-Müll schon am Gate abblitzen) und praktische Experimente mit hybrider Post-Quanten-Kryptografie (`X25519MLKEM768`) – man kann ja schon mal testen, bevor der Rest noch Passwörter in Tabellen pflegt.
+- **Lokale KI ohne Hype-Theater:** Statt Buzzword-Bingo laufen hier pragmatische, lokale Prompt- und Triage-Frameworks – mit nüchterner Physik-Plausibilitätsprüfung und null Toleranz gegenüber Layer-8-Ausreden.
+- **Labor-Spielwiese (Physik & Code):** Spiking Neural Networks, lokale Quantensimulationen und ein ungesunder Hang zu Astrophysik, Radiosignalen und klassischen Heisenbugs – Bugs, die in dem Moment verschwinden, in dem man sie messen will.
+- **System-Pragmatismus:** Wenn ein Problem mit 40 Zeilen PowerShell oder Python gelöst ist, braucht es keinen Kubernetes-Cluster. Wenn eine Taste nervt, wird sie umbelegt statt neu gekauft. Und wenn eine Software heimlich nach Hause telefoniert, verliert sie ihre Telefonrechte.
+
+### Technische Hausordnung
+
+| Prinzip | Umsetzung |
+| :--- | :--- |
+| **Telemetrie** | Null. Was lokal passiert, bleibt lokal. |
+| **Architektur** | Local-first, schlank, wartbar – keine Abo-Geiselhaft. |
+| **Lizenz** | MIT. Läuft es gut: gern geschehen. Bricht es: du darfst beide Hälften behalten. |
+| **Daten-Hygiene** | API-Keys, lokale Pfade und private Spuren werden vor jedem Push entfernt. |
+| **Realitäts-Check** | Erst messen, dann glauben. Bauchgefühl ist kein Debugger. |
+
+---
+
+*Kein Full-Stack-Rockstar. Kein KI-Evangelist. Einfach jemand mit einer chronischen Allergie gegen Bloatware, Cloud-Zwang und kaputte Standards.*
