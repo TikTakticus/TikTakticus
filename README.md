@@ -1,16 +1,19 @@
-## TikTakticus — Lokal. Nüchtern. Ohne Telemetrie.
+# TikTakticus
 
-> *„Laplaces Dämon behauptet, das Universum sei vollständig deterministisch. Der Mann hat offensichtlich noch nie versucht, ein Windows-Netzwerkproblem nach einem Reboot zu reproduzieren.“*
+Lokal, schlank, ohne Telemetrie.
 
-Ich baue **local-first Werkzeuge unter MIT-Lizenz** für Leute, die keine Lust auf 400-MB-Wrapper, Cloud-Zwang und geschwätzige Hintergrunddienste haben. Kurz gesagt: Software, die genau das tut, was draufsteht – und danach einfach den Mund hält.
+Ich entwickle Open-Source-Werkzeuge unter MIT-Lizenz nach dem Local-First-Prinzip – ohne Cloud-Zwang, ohne unnötigen Overhead und ohne Datensammlung im Hintergrund.
 
-### Womit ich mir die Nerven ruiniere
+## Schwerpunkte
 
-- **Netzwerk & Tunnel-Hygiene:** WireGuard-Setups, DNS-Filterung über Shannon-Entropie (damit DGA-Rauschen und Tracking-Müll schon am Gate abblitzen) und praktische Experimente mit hybrider Post-Quanten-Kryptografie (`X25519MLKEM768`) – man kann ja schon mal testen, bevor der Rest noch Passwörter in Tabellen pflegt.
-- **Lokale KI ohne Hype-Theater:** Statt Buzzword-Bingo laufen hier pragmatische, lokale Prompt- und Triage-Frameworks – mit nüchterner Physik-Plausibilitätsprüfung und null Toleranz gegenüber Layer-8-Ausreden.
-- **Labor-Spielwiese (Physik & Code):** Spiking Neural Networks, lokale Quantensimulationen und ein ungesunder Hang zu Astrophysik, Radiosignalen und klassischen Heisenbugs – Bugs, die in dem Moment verschwinden, in dem man sie messen will.
-- **System-Pragmatismus:** Wenn ein Problem mit 40 Zeilen PowerShell oder Python gelöst ist, braucht es keinen Kubernetes-Cluster. Wenn eine Taste nervt, wird sie umbelegt statt neu gekauft. Und wenn eine Software heimlich nach Hause telefoniert, verliert sie ihre Telefonrechte.
+- **Netzwerk & Sicherheit:** WireGuard-Setups, DNS-Filterung (u. a. über Shannon-Entropie gegen Tracking und DGA-Domains) sowie Tests mit hybrider Post-Quanten-Kryptografie (`X25519MLKEM768`).
+- **Lokale KI:** Pragmatische Prompt- und Triage-Frameworks mit vollständig lokalem Betrieb.
+- **Simulation & Technik:** Spiking Neural Networks, lokale Quantensimulationen sowie Themen rund um Astrophysik und Radiosignale.
+- **System-Skripte:** Direkte, schlanke Lösungen in PowerShell und Python statt überladener Frameworks.
 
+## Lizenz
+
+Die Projekte stehen in der Regel unter der MIT-Lizenz (Details im jeweiligen Repository).
 ### Technische Hausordnung
 
 | Prinzip | Umsetzung |
@@ -26,15 +29,23 @@ Ich baue **local-first Werkzeuge unter MIT-Lizenz** für Leute, die keine Lust a
 *Kein Full-Stack-Rockstar. Kein KI-Evangelist. Einfach jemand mit einer chronischen Allergie gegen Bloatware, Cloud-Zwang und kaputte Standards.*
 
 <details>
-<summary><b>🇬🇧 Short English Version</b></summary>
+<summary>English</summary>
 
-<br>
+## TikTakticus
 
-> *"Laplace's demon claimed the universe is fully deterministic. He clearly never debugged a Heisenbug over a flaky DNS cache after a Windows reboot."*
+Local, lightweight, no telemetry.
 
-Hobbyist builder of **MIT-licensed, local-first tools** with **zero telemetry**.  
-Tinkering with WireGuard tunnels, Shannon-entropy DNS blackholing, hybrid post-quantum crypto experiments (`X25519MLKEM768`), local LLM triage pipelines, spiking neural networks, quantum simulators, and radio-astronomy rabbit holes.
+I build local-first open-source tools under the MIT license—no cloud lock-in, no unnecessary overhead, and no background data collection.
 
-**Core rule:** If 40 lines of Python or PowerShell get the job done, keep the Kubernetes cluster in the garage. Measure first, hype never.
+### Focus Areas
+
+- **Networking & Security:** WireGuard setups, DNS filtering (including Shannon entropy against tracking and DGA domains), and testing hybrid post-quantum cryptography (`X25519MLKEM768`).
+- **Local AI:** Practical prompt and triage frameworks running fully locally.
+- **Simulation & Tech:** Spiking neural networks, local quantum simulations, astrophysics, and radio signals.
+- **System Scripts:** Direct, lean PowerShell and Python solutions instead of bloated frameworks.
+
+### License
+
+Projects are generally released under the MIT license (see each repository for details).
 
 </details>
