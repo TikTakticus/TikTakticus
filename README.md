@@ -8,7 +8,6 @@ Ich entwickle Open-Source-Werkzeuge unter MIT-Lizenz nach dem Local-First-Prinzi
 
 - **Netzwerk & Sicherheit:** WireGuard-Setups, DNS-Filterung (u. a. über Shannon-Entropie gegen Tracking und DGA-Domains) sowie Tests mit hybrider Post-Quanten-Kryptografie (`X25519MLKEM768`).
 - **Lokale KI:** Pragmatische Prompt- und Triage-Frameworks mit vollständig lokalem Betrieb.
-- **Simulation & Technik:** Spiking Neural Networks, lokale Quantensimulationen sowie Themen rund um Astrophysik und Radiosignale.
 - **System-Skripte:** Direkte, schlanke Lösungen in PowerShell und Python statt überladener Frameworks.
 
 ## Lizenz
